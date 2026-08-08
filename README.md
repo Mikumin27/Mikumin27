@@ -16,8 +16,6 @@
   <li>Rust (learning basics)</li>
 </ul>
 
-<h3>Currently in the last year of my apprenticeship!</h3>
-
 <details> 
   <summary>💻 GitHub Profile Stats</summary>
   <div>
